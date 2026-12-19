@@ -1,0 +1,47 @@
+# Pack de ressources : le plugin le fabrique au démarrage et le sert lui-même.
+pack:
+  port: 8163
+  # Adresse publique vue par les joueurs. Vide : l'adresse que le joueur a tapée pour se connecter.
+  adresse: ""
+  obligatoire: true
+  message: "Ce pack dessine le menu du serveur."
+
+# Ouvrir le menu avec la boussole en main (clic droit). Sinon : /warp, /astrolabe, /nav ou /menu.
+boussole-en-main: true
+# La molette de la souris tourne la roue. Le pack cache alors la barre de remplissage des sacs
+# dans tous les menus du jeu, et le fond noir de la barre d'usure des outils.
+molette: true
+
+maisons:
+  # Nombre de maisons par joueur. Plus avec la permission astrolabe.maisons.<nombre>,
+  # sans limite avec astrolabe.maisons.illimite.
+  limite: 5
+  # Secondes d'attente avant une téléportation ; bouger ou être touché l'annule.
+  attente: 3
+
+# Les destinations de la roue, dans l'ordre. icone : un objet du jeu, il tourne en 3D au centre du cadran.
+destinations:
+  survie:
+    nom: Survie
+    sous-titre: "Monde d'origine"
+    description: "Le monde où tout commence. Bâtis, explore, survis."
+    icone: minecraft:iron_pickaxe
+    monde: world
+  nether:
+    nom: Nether
+    sous-titre: "Le monde d'en bas"
+    description: "Lave, forteresses et trésors pour les plus braves."
+    icone: minecraft:netherrack
+    monde: world_nether
+  end:
+    nom: End
+    sous-titre: "Les îles du dragon"
+    description: "Le dragon t'attend au bout du vide."
+    icone: minecraft:ender_eye
+    monde: world_the_end
+  # Un autre serveur derrière Velocity ou BungeeCord :
+  # skyblock:
+  #   nom: Skyblock
+  #   sous-titre: "Une île, le ciel"
+  #   icone: minecraft:oak_sapling
+  #   serveur: skyblock

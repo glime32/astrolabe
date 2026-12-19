@@ -1,0 +1,10 @@
+name: Astrolabe
+version: "${version}"
+main: astrolabe.Astrolabe
+api-version: "26.3"
+description: Menu de navigation en plein écran pour serveurs Paper.
+permissions:
+  astrolabe.menu:
+    default: true
+  astrolabe.maisons.illimite:
+    default: op

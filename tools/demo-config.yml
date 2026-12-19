@@ -1,0 +1,75 @@
+pack:
+  port: 8163
+  adresse: ""
+  obligatoire: true
+  message: "Ce pack dessine le menu du serveur."
+boussole-en-main: true
+molette: true
+maisons:
+  limite: 5
+  attente: 3
+# Réseau moddé inventé pour la démo : noms de serveurs et nombres de joueurs factices.
+destinations:
+  survie:
+    nom: Survie
+    sous-titre: "Serveur Origine"
+    description: "Le monde où tout commence, avec plus de deux cents mods."
+    icone: minecraft:oak_log
+    monde: world
+    joueurs-demo: 21480
+  minage:
+    nom: Minage
+    sous-titre: "Serveur Abysses"
+    description: "Des cavernes sans fond et les minerais de quarante mods."
+    icone: minecraft:diamond_pickaxe
+    serveur: minage
+    joueurs-demo: 13612
+  lune:
+    nom: Lune
+    sous-titre: "Serveur Séléné"
+    description: "Construis ta fusée, pose-toi sur la Lune, bâtis ta base."
+    icone: minecraft:firework_rocket
+    serveur: lune
+    joueurs-demo: 9876
+  skyblock:
+    nom: Skyblock
+    sous-titre: "Serveur Archipel"
+    description: "Une île, un arbre, et tout le ciel à conquérir."
+    icone: minecraft:oak_sapling
+    serveur: skyblock
+    joueurs-demo: 18452
+  creatif:
+    nom: Créatif
+    sous-titre: "Serveur Atelier"
+    description: "Des parcelles sans limite et tous les blocs des mods."
+    icone: minecraft:painting
+    serveur: creatif
+    joueurs-demo: 7104
+  end:
+    nom: End
+    sous-titre: "Serveur Néant"
+    description: "Le dragon t'attend au bout du vide."
+    icone: minecraft:ender_eye
+    monde: world_the_end
+    joueurs-demo: 5987
+  nether:
+    nom: Nether
+    sous-titre: "Serveur Brasier"
+    description: "Lave, forteresses et trésors pour les plus braves."
+    icone: minecraft:netherrack
+    monde: world_nether
+    joueurs-demo: 6450
+  donjons:
+    nom: Donjons
+    sous-titre: "Serveur Crypte"
+    description: "Des donjons nouveaux à chaque partie, à faire en groupe."
+    icone: minecraft:iron_sword
+    serveur: donjons
+    joueurs-demo: 8761
+  minijeux:
+    nom: Mini-jeux
+    sous-titre: "Serveur Arène"
+    description: "Une partie toutes les cinq minutes, du parkour au combat."
+    icone: minecraft:bow
+    serveur: arene
+    joueurs-demo: 11120
