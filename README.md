@@ -22,6 +22,8 @@ Paper 26.3 and Java 25. Players need a 26.3 client or newer.
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/astrolabe/releases/latest), ready to use.
+
 1. Put `astrolabe-0.1.0.jar` in `plugins/` and start the server once.
 2. Open port 8163, or set `pack.port` to a port that is already open.
 3. Edit `plugins/Astrolabe/config.yml` and restart.
